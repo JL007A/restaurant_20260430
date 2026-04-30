@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>台北頂級奢華餐廳</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Arial", sans-serif;
+      }
+
+      body {
+        background-color: #f8f1e9;
+        color: #333;
+      }
+
+      /* Header */
+      header {
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+          url("./images/0bg.jpg") no-repeat center center;
+        background-size: cover;
+        background-position: center;
+        height: 60vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: #fff;
+      }
+
+      header h1 {
+        font-size: 3rem;
+        font-weight: 300;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+      }
+
+      header p {
+        font-size: 1.2rem;
+        margin-top: 10px;
+        opacity: 0.9;
+      }
+
+      /* Restaurant Section */
+      .restaurants {
+        max-width: 1200px;
+        margin: 50px auto;
+        padding: 0 20px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 30px;
+      }
+
+      .restaurant-card {
+        background: #fff;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease;
+      }
+
+      .restaurant-card:hover {
+        transform: translateY(-10px);
+      }
+
+      .restaurant-card img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+      }
+
+      .restaurant-card .content {
+        padding: 20px;
+      }
+
+      .restaurant-card h3 {
+        font-size: 1.8rem;
+        color: #2b2b2b;
+        margin-bottom: 10px;
+      }
+
+      .restaurant-card p {
+        font-size: 1rem;
+        color: #555;
+        line-height: 1.6;
+      }
+
+      .restaurant-card a {
+        display: inline-block;
+        margin-top: 15px;
+        padding: 10px 20px;
+        background: #8b5e3c;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 5px;
+        transition: background 0.3s ease;
+      }
+
+      .restaurant-card a:hover {
+        background: #6b4e31;
+      }
+
+      /* Footer */
+      footer {
+        background: #2b2b2b;
+        color: #fff;
+        text-align: center;
+        padding: 20px 0;
+        margin-top: 50px;
+      }
+
+      footer p {
+        font-size: 0.9rem;
+      }
+
+      /* Responsive Design */
+      @media (max-width: 768px) {
+        header h1 {
+          font-size: 2rem;
+        }
+
+        header p {
+          font-size: 1rem;
+        }
+
+        .restaurants {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>台北頂級奢華餐廳</h1>
+        <p>探索台北最精緻的餐飲體驗，盡享奢華與美味</p>
+      </div>
+    </header>
+
+    <section class="restaurants">
+      <div class="restaurant-card">
+        <img src="./images/ys_0.jpg" alt="圓山大飯店" />
+        <div class="content">
+          <h3>圓山大飯店</h3>
+          <p>座落於台北市中心的圓山大飯店，以其典雅的中式宮廷建築與頂級餐飲聞名。金龍餐廳提供精緻粵菜與台式佳餚，融合傳統與現代的奢華用餐體驗，讓每位賓客感受到皇室般的尊榮。</p>
+          <a href="./ys.html" target="_blank">探索更多</a>
+        </div>
+      </div>
+
+      <div class="restaurant-card">
+        <img src="./images/bd_01.jpg" alt="隨意鳥餐廳101" />
+        <div class="content">
+          <h3>隨意鳥餐廳101</h3>
+          <p>位於台北101高樓的隨意鳥餐廳，擁有無與倫比的城市天際線景觀。提供頂級義大利料理與精選葡萄酒，結合視覺與味覺的雙重享受，是商務與浪漫晚餐的絕佳選擇。</p>
+          <a href="./bd.html" target="_blank">探索更多</a>
+        </div>
+      </div>
+
+      <div class="restaurant-card">
+        <img src="./images/raw_0.jpg" alt="RAW" />
+        <div class="content">
+          <h3>RAW</h3>
+          <p>由名廚江振誠主理的RAW，以創意台式料理席捲美食界。餐廳以當季食材打造驚艷味蕾的菜單，結合藝術般的擺盤與現代設計的用餐環境，帶來無與倫比的感官饗宴。</p>
+          <a href="./raw.html" target="_blank">探索更多</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 台北頂級奢華。</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>圓山大飯店 - 精緻佳餚</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Arial", sans-serif;
+      }
+
+      body {
+        background-color: #f8f1e9;
+        color: #333;
+      }
+
+      /* Header */
+      header {
+        background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("./images/ys_0.jpg");
+        background-size: cover;
+        background-position: center;
+        height: 50vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: #fff;
+      }
+
+      header h1 {
+        font-size: 2.5rem;
+        font-weight: 300;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+      }
+
+      header p {
+        font-size: 1.1rem;
+        margin-top: 10px;
+        opacity: 0.9;
+      }
+
+      /* Dishes Section */
+      .dishes {
+        max-width: 1200px;
+        margin: 50px auto;
+        padding: 0 20px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+      }
+
+      .dish-card {
+        background: #fff;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease;
+      }
+
+      .dish-card:hover {
+        transform: translateY(-8px);
+      }
+
+      .dish-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+      }
+
+      .dish-card .content {
+        padding: 15px;
+      }
+
+      .dish-card h3 {
+        font-size: 1.5rem;
+        color: #2b2b2b;
+        margin-bottom: 10px;
+      }
+
+      .dish-card p {
+        font-size: 0.95rem;
+        color: #555;
+        line-height: 1.5;
+      }
+
+      /* Footer */
+      footer {
+        background: #2b2b2b;
+        color: #fff;
+        text-align: center;
+        padding: 20px 0;
+        margin-top: 50px;
+      }
+
+      footer p {
+        font-size: 0.9rem;
+      }
+
+      /* Responsive Design */
+      @media (max-width: 768px) {
+        header h1 {
+          font-size: 2rem;
+        }
+
+        header p {
+          font-size: 1rem;
+        }
+
+        .dishes {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>圓山大飯店</h1>
+        <p>品味經典，尊享奢華佳餚</p>
+        <br />
+        <br />
+        <button onclick="location.href = 'index.html'">返回首頁</button>
+      </div>
+    </header>
+
+    <section class="dishes">
+      <div class="dish-card">
+        <img src="./images/ys_11.jpg" alt="宮廷佛跳牆" />
+        <div class="content">
+          <h3>宮廷佛跳牆</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        </div>
+      </div>
+
+      <div class="dish-card">
+        <img src="./images/ys_12.jpg" alt="金龍燒鴨" />
+        <div class="content">
+          <h3>金龍燒鴨</h3>
+          <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        </div>
+      </div>
+
+      <div class="dish-card">
+        <img src="./images/ys_13.jpg" alt="松露鮑魚盅" />
+        <div class="content">
+          <h3>松露鮑魚盅</h3>
+          <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+        </div>
+      </div>
+
+      <div class="dish-card">
+        <img src="./images/ys_14.jpg" alt="桂花糖藕" />
+        <div class="content">
+          <h3>桂花糖藕</h3>
+          <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 保留所有權利。</p>
+    </footer>
+  </body>
+</html>
